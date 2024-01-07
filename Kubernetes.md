@@ -6,6 +6,8 @@
 
 `minikube dashboard`
 
+`minikube service first-app` -> minikube creates an external IP for us to access our services
+
 ## _kubectl_ commands - managing the kubernetes cluster
 
 `kubectl create deployment first-app --image=_repo_/node-starter:1`
@@ -17,4 +19,5 @@
   - NodePort -> exposes this via the IP of the worker node, which makes it accessible from the outside
   - LoadBalancer -> creates a load balancer in the infrastructure of our cluster, exposes an unique IP and balances the incoming traffic to all pods, which are part of the service.
 
-`minikube service first-app`
+`kubectl scale deployment/first-app --replicas=3`
+

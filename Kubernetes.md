@@ -33,4 +33,6 @@ Kubernetes has rolling updates, so if you change the image to a new one (a newer
 
 `kubectl rollout history deployment/first-app --revision=1` -> get a more detailed view of a specific rollout
 
+`kubectl rollout undo deployment/first-app --to-revision=1` -> returns the app to a specific previous revision
+
 

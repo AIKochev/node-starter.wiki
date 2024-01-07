@@ -21,3 +21,16 @@
 
 `kubectl scale deployment/first-app --replicas=3`
 
+`kubectl set image deployment/first-app node-starter=alexkochev/node-starter:v2`
+
+Kubernetes has rolling updates, so if you change the image to a new one (a newer version) it will start a new pod and try to launch it. But if the image is invalid then that new pod will be stuck. We can rollback that deployment and fix whatever we need to fix, before trying the update.
+
+`kubectl rollout status deployment/first-app`
+
+`kubectl rollout undo deployment/first-app`
+
+`kubectl rollout history deployment/first-app`
+
+`kubectl rollout history deployment/first-app --revision=1` -> get a more detailed view of a specific rollout
+
+

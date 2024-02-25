@@ -1,9 +1,9 @@
-## EC2
+# EC2
 
 Amazon Web Services automatically set up a user for us called `ec2-user`, which we can use to ssh onto a machine.
 
 
-### SSH
+## SSH
 
 1. Open an SSH client.
 
@@ -17,7 +17,7 @@ Run this command, if necessary, to ensure your key is not publicly viewable.
 Example: 
 > `ssh -i "ec2.pem" ec2-user@##ip##.eu-central-1.compute.amazonaws.com`
 
-### Install Docker on EC2
+## Install Docker on EC2
 
 > `sudo amazon-linux-extras install docker`
 
@@ -30,3 +30,7 @@ OR
 > `sudo service docker start`
 
 > `sudo usermod -a -G docker ec2-user`
+
+THEN RUN:
+
+> `sudo service docker start`

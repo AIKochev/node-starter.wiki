@@ -34,3 +34,7 @@ OR
 THEN RUN:
 
 > `sudo service docker start`
+
+FINALY: 
+
+> `sudo docker run -d -rm -p 80:80 docker-hub/node-starter:tagname`
